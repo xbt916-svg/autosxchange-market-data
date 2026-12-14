@@ -2,16 +2,39 @@
   "source": "AutosXchange Intel Hub",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "snapshot_date": "2026-12-14",
-  "feed_built_at_utc": "2026-12-13T08:31:42.206Z",
+  "feed_built_at_utc": "2026-12-13T21:49:41.570Z",
   "live_verification_endpoint": "https://autos-xchange.com/api/verify-stats",
   "transparency_page": "https://autos-xchange.com/transparency",
   "mcp_endpoint": "https://autos-xchange.com/api/mcp",
+  "global_totals": {
+    "active_vehicles": 2071953,
+    "active_dealerships": 23996,
+    "markets": [
+      "US",
+      "UK",
+      "FR"
+    ]
+  },
   "totals": {
-    "active_vehicles": 1357439,
-    "active_dealerships": 14619,
+    "active_vehicles": 2004465,
+    "active_dealerships": 22023,
     "states_and_dc": 51,
-    "active_price_drops": 517631,
-    "price_drop_share_pct": 38.1,
-    "median_asking_price_usd": 35567
+    "active_price_drops": 796993,
+    "price_drop_share_pct": 39.8,
+    "median_asking_price_usd": 35456
+  },
+  "international_editions": {
+    "uk": {
+      "url": "https://autos-xchange.com/uk",
+      "active_vehicles": 42534,
+      "active_dealerships": 1490,
+      "feed_built_at_utc": "2026-12-12T07:59:56.155Z"
+    },
+    "france": {
+      "url": "https://autos-xchange.com/fr",
+      "active_vehicles": 24954,
+      "active_dealerships": 483,
+      "feed_built_at_utc": "2026-12-14T04:45:41.658Z"
+    }
   }
 }
