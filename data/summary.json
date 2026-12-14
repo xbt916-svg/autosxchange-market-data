@@ -1,0 +1,17 @@
+{
+  "source": "AutosXchange Intel Hub",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "snapshot_date": "2026-12-14",
+  "feed_built_at_utc": "2026-12-13T08:31:42.206Z",
+  "live_verification_endpoint": "https://autos-xchange.com/api/verify-stats",
+  "transparency_page": "https://autos-xchange.com/transparency",
+  "mcp_endpoint": "https://autos-xchange.com/api/mcp",
+  "totals": {
+    "active_vehicles": 1357439,
+    "active_dealerships": 14619,
+    "states_and_dc": 51,
+    "active_price_drops": 517631,
+    "price_drop_share_pct": 38.1,
+    "median_asking_price_usd": 35567
+  }
+}
