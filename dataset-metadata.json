@@ -1,0 +1,149 @@
+{
+  "title": "AutosXchange Open US Automotive Market Dataset",
+  "id": "autosxchange/autosxchange-open-us-automotive-market-dataset",
+  "subtitle": "Live U.S. car asking prices, dealer counts & verified price-drop rates across 2,007,684+ vehicles (CC BY 4.0)",
+  "description": "## Overview\nAggregated U.S. automotive retail asking-price, dealership-density, and verified price-drop benchmarks computed directly from **2,007,684 live U.S. dealer listings across 22,028 dealerships** in 51 U.S. states and D.C. (part of AutosXchange's **2,074,634 global active vehicles across 24,008 dealerships** including UK /uk and France /fr).\n\n### Headline Snapshot (2026-12-16)\n- **U.S. Active Vehicles:** 2,007,684 across 22,028 dealerships\n- **U.S. Median Asking Price:** $35,448\n- **Active Verified Price Drops:** 815,432 (40.6% of active inventory)\n- **Global Coverage:** US (2,007,684), UK (41,973), France (24,977)\n\n### Live APIs, MCP Server & Partner Integrations\n- **Interactive Market Intel Hub & Dataset:** https://autos-xchange.com/market/data\n- **Live Machine Verification:** https://autos-xchange.com/api/verify-stats\n- **MCP Server (AI Assistants):** https://autos-xchange.com/api/mcp\n- **OpenAPI 3.1 & Developer Portal:** https://autos-xchange.com/developers\n- **Voice-Agent Brief API & A2A:** https://autos-xchange.com/api/voice-brief · https://autos-xchange.com/.well-known/agent-card.json\n- **Auto Lenders & Credit Unions:** https://autos-xchange.com/for-lenders\n- **Auto Insurance Agencies & Carriers:** https://autos-xchange.com/for-insurance\n\n### Methodology & Provenance\nRefreshed weekly from AutosXchange's live 3-hour dealership feed pipeline. Contains strictly aggregated market statistics (no individual consumer PII or scraped dealer directories). Asking prices reflect dealer-advertised prices, not final transaction prices.\n\n### Attribution (CC BY 4.0)\n`Source: AutosXchange Intel Hub (https://autos-xchange.com/market)`",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "keywords": [
+    "automobiles and vehicles",
+    "automotive",
+    "used cars",
+    "car prices",
+    "pricing",
+    "united states",
+    "business",
+    "economics",
+    "tabular",
+    "market analysis"
+  ],
+  "resources": [
+    {
+      "path": "data/us-states-asking-prices.csv",
+      "description": "State-level U.S. dealer inventory counts, median asking prices, active price drops, price-drop share %, and average price drop in USD (51 states + D.C.).",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "description": "2-letter U.S. state or DC postal code",
+            "type": "string"
+          },
+          {
+            "name": "active_vehicles",
+            "description": "Count of active dealer-listed vehicles in the state",
+            "type": "integer"
+          },
+          {
+            "name": "active_dealerships",
+            "description": "Count of active verified dealerships in the state",
+            "type": "integer"
+          },
+          {
+            "name": "active_price_drops",
+            "description": "Count of active vehicles with a verified asking-price reduction",
+            "type": "integer"
+          },
+          {
+            "name": "price_drop_share_pct",
+            "description": "Percentage of active listings with a verified price cut",
+            "type": "number"
+          },
+          {
+            "name": "median_asking_price_usd",
+            "description": "Median dealer asking price in USD",
+            "type": "integer"
+          },
+          {
+            "name": "avg_price_drop_usd",
+            "description": "Average asking-price reduction in USD among vehicles with price cuts",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/us-top100-cities-asking-prices.csv",
+      "description": "Top 100 U.S. cities by active dealer inventory with dealership counts, price-drop rates, and median asking prices in USD.",
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "description": "U.S. city name",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "description": "2-letter U.S. state code",
+            "type": "string"
+          },
+          {
+            "name": "active_vehicles",
+            "description": "Active dealer-listed vehicles in the city",
+            "type": "integer"
+          },
+          {
+            "name": "active_dealerships",
+            "description": "Active verified dealerships in the city",
+            "type": "integer"
+          },
+          {
+            "name": "active_price_drops",
+            "description": "Active listings with a verified asking-price cut",
+            "type": "integer"
+          },
+          {
+            "name": "price_drop_share_pct",
+            "description": "Percentage of active city listings with a price drop",
+            "type": "number"
+          },
+          {
+            "name": "median_asking_price_usd",
+            "description": "Median asking price in USD",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/us-top40-makes-asking-prices.csv",
+      "description": "Top 40 automotive makes across the U.S. with active vehicle counts, price-drop rates, and median asking prices in USD.",
+      "schema": {
+        "fields": [
+          {
+            "name": "make",
+            "description": "Vehicle manufacturer / make name",
+            "type": "string"
+          },
+          {
+            "name": "active_vehicles",
+            "description": "Active dealer-listed vehicles nationwide for this make",
+            "type": "integer"
+          },
+          {
+            "name": "active_price_drops",
+            "description": "Active vehicles for this make with a verified price drop",
+            "type": "integer"
+          },
+          {
+            "name": "price_drop_share_pct",
+            "description": "Percentage of active vehicles for this make with a price drop",
+            "type": "number"
+          },
+          {
+            "name": "median_asking_price_usd",
+            "description": "Median asking price in USD for this make",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/summary.json",
+      "description": "Global (US, UK, France) and U.S. headline catalog totals, snapshot timestamp, and live verification endpoints."
+    }
+  ]
+}
